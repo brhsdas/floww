@@ -1,0 +1,120 @@
+# ─── Floww: archivos excluidos del repositorio ───────────────────────────────
+
+# Memoria persistente del proyecto (contiene estado interno, no código)
+memory/
+
+# Informes de quality gates (artefactos de proceso, no de código)
+quality_reports/
+
+# Proyectos generados por Floww (se crean en C:\Projects\, no aquí)
+# Si en algún momento se mueven dentro del repo, excluirlos igualmente
+projects/
+
+
+# ─── Credenciales y variables de entorno ─────────────────────────────────────
+
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+credentials.json
+service-account.json
+
+
+# ─── Archivos temporales del sistema operativo ───────────────────────────────
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS (por si se colabora desde Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V8
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+
+# ─── Editores e IDEs ──────────────────────────────────────────────────────────
+
+# VS Code (se excluyen settings locales pero se puede incluir .vscode/extensions.json si se quiere)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+Session.vim
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+
+# ─── Node.js (por si se añade tooling en el futuro) ──────────────────────────
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn/cache
+.pnp.*
+
+
+# ─── Python (por si se añaden scripts) ───────────────────────────────────────
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.Python
+
+
+# ─── Logs y temporales genéricos ─────────────────────────────────────────────
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.cache
+.cache/
+tmp/
+temp/
